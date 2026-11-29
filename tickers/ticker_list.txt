@@ -2846,7 +2846,6 @@ DCRE - DoubleLine Commercial Real Estate Debt ETF
 DCTH - Delcath Systems, Inc. - Common Stock
 DCX - Digital Currency X Technology Inc. - Class A Ordinary Shares
 DD - DuPont de Nemours, Inc. Common Stock
-DDC - DDC Enterprise Limited Class A Ordinary Shares
 DDD - 3D Systems Corporation Common Stock
 DDDD - YieldMax U.S. Stocks Target Double Distribution ETF
 DDEC - FT Vest U.S. Equity Deep Buffer ETF - December
