@@ -247,7 +247,6 @@ AER - AerCap Holdings N.V. Ordinary Shares
 AERO - Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)
 AERT - Aeries Technology, Inc. - Class A Ordinary Share
 AERTW - Aeries Technology, Inc. - Warrant
-AES - The AES Corporation Common Stock
 AESB - Harbor AlphaEdge Small Cap Core ETF
 AESG - Harbor AlphaEdge Small Cap Growth ETF
 AESI - Atlas Energy Solutions Inc. Common Stock
@@ -2189,6 +2188,7 @@ CHNR - China Natural Resources, Inc. - Common Shares
 CHNU - 2x Chainlink ETF
 CHOW - ChowChow Cloud International Holdings Limited Ordinary Shares
 CHPG - ChampionsGate Acquisition Corporation - Class A Ordinary Share
+CHPGR - ChampionsGate Acquisition Corporation - Rights
 CHPGU - ChampionsGate Acquisition Corporation - Unit
 CHPS - Xtrackers Semiconductor Select Equity ETF
 CHPT - ChargePoint Holdings, Inc. Common Stock
@@ -2487,6 +2487,7 @@ CPNM - Calamos Nasdaq-100 Structured Alt Protection ETF - March
 CPNQ - Calamos Nasdaq-100 Structured Alt Protection ETF December
 CPNS - Calamos Nasdaq-100 Structured Alt Protection ETF  September
 CPOP - Pop Culture Group Co., Ltd - Class A Ordinary Shares
+CPQL - Counterpoint Quantitative Large Equity ETF
 CPRA - Calamos Russell 2000 Structured Alt Protection ETF - April
 CPRI - Capri Holdings Limited Ordinary Shares
 CPRJ - Calamos Russell 2000 Structured Alt Protection ETF  July
@@ -2567,6 +2568,7 @@ CRL - Charles River Laboratories International, Inc. Common Stock
 CRM - Salesforce, Inc. Common Stock
 CRMD - CorMedix Inc. - Common Stock
 CRMG - Leverage Shares 2X Long CRM Daily ETF
+CRML - Critical Metals Corp. - Ordinary Shares
 CRMLW - Critical Metals Corp. - Warrants
 CRMN - Skyline Builders Group Holding Limited - Class A Ordinary Shares
 CRMT - America's Car-Mart, Inc. - Common Stock
@@ -3016,6 +3018,7 @@ DIG - ProShares Ultra Energy
 DIHP - Dimensional International High Profitability ETF
 DIM - WisdomTree International MidCap Dividend Fund
 DIN - Dine Brands Global, Inc. Common Stock
+DINK - Roundhill S&P 500 Defensive Income ETF
 DINO - HF Sinclair Corporation Common Stock
 DINT - Davis Select International ETF
 DIOD - Diodes Incorporated - Common Stock
@@ -3078,6 +3081,7 @@ DLXY - Delixy Holdings Limited - Class A Ordinary Shares
 DLY - DoubleLine Yield Opportunities Fund Common Shares of Beneficial Interest
 DMA - Destra Multi-Alternative Fund Common Stock
 DMAA - Drugs Made In America Acquisition Corp. - Ordinary Shares
+DMAAR - Drugs Made In America Acquisition Corp. - Rights
 DMAAU - Drugs Made In America Acquisition Corp. - Units
 DMAC - DiaMedica Therapeutics Inc. - Common Stock
 DMAR - FT Vest U.S. Equity Deep Buffer ETF - March
@@ -3149,6 +3153,7 @@ DRDB - Roman DBDR Acquisition Corp. II - Ordinary shares
 DRDBU - Roman DBDR Acquisition Corp. II - Unit
 DRDBW - Roman DBDR Acquisition Corp. II - Warrants
 DRES - GMO Domestic Resilience ETF
+DRFT - The Sector Rotation Long/Short ETF
 DRGN - Themes China Generative Artificial Intelligence ETF
 DRH - Diamondrock Hospitality Company - Common Stock
 DRI - Darden Restaurants, Inc. Common Stock
@@ -3729,6 +3734,7 @@ EUIG - iShares Euro Investment Grade Corporate Bond USD Hedged ETF
 EUM - ProShares Short MSCI Emerging Markets
 EUO - ProShares UltraShort Euro
 EURK - Eureka Acquisition Corp - Class A Ordinary Share
+EURKR - Eureka Acquisition Corp - Right
 EURKU - Eureka Acquisition Corp - Unit
 EURL - Direxion Daily FTSE Europe Bull 3X ETF
 EUSA - iShares MSCI USA Equal Weighted ETF
@@ -4191,7 +4197,7 @@ FLO - Flowers Foods, Inc. Common Stock
 FLOC - Flowco Holdings Inc. Class A Common Stock
 FLOT - iShares Floating Rate Bond ETF
 FLOW - Global X U.S. Cash Flow Kings 100 ETF
-FLQL - Franklin U.S. Large Cap Multifactor Index ETF
+FLQL - Franklin Core U.S. Enhanced Equity ETF
 FLQM - Franklin U.S. Mid Cap Multifactor Index ETF
 FLQS - Franklin U.S. Small Cap Multifactor Index ETF
 FLR - Fluor Corporation Common Stock
@@ -4697,6 +4703,7 @@ GHYG - iShares US & Intl High Yield Corp Bond ETF
 GIAX - Nicholas Global Equity and Income ETF
 GIB - CGI Inc. Common Stock
 GIBO - GIBO Holdings Limited - Class A Ordinary Shares
+GIBOW - GIBO Holdings Limited - Warrants
 GIC - Global Industrial Company Common Stock
 GIEQ - Goldman Sachs Data Enhanced International Equity ETF
 GIFT - Giftify, Inc. - Common Stock
@@ -4944,10 +4951,12 @@ GSBD - Goldman Sachs BDC, Inc. Common Stock
 GSC - Goldman Sachs Small Cap Equity ETF
 GSCZ - Goldman Sachs Securitized Income ETF
 GSEE - Goldman Sachs MarketBeta Emerging Markets Equity ETF
+GSEF - GuideStone Funds Equity Index ETF
 GSEP - FT Vest U.S. Equity Moderate Buffer ETF - September
 GSEU - Goldman Sachs ActiveBeta Europe Equity ETF
 GSEW - Goldman Sachs Equal Weight U.S. Large Cap Equity ETF
 GSG - iShares GSCI Commodity-Indexed Trust Fund
+GSGF - GuideStone Funds Growth Equity Index ETF
 GSGO - Goldman Sachs Growth Opportunities ETF
 GSHD - Goosehead Insurance, Inc. - Class A Common Stock
 GSHR - Gesher Acquisition Corp. II - Class A Ordinary Shares
@@ -4977,7 +4986,9 @@ GSST - Goldman Sachs Ultra Short Bond ETF
 GSUI - Grayscale Sui Staking ETF
 GSUN - Golden Sun Technology Group Limited - Class A Ordinary Shares
 GSUS - Goldman Sachs MarketBeta U.S. Equity ETF
+GSVF - GuideStone Funds Value Equity Index ETF
 GSWO - Goldman Sachs ActiveBeta World Equity ETF
+GSXF - GuideStone Funds International Equity Index ETF
 GSY - Invesco Ultra Short Duration ETF
 GT - The Goodyear Tire & Rubber Company - Common Stock
 GTBP - GT Biopharma, Inc. - Common Stock
@@ -5178,7 +5189,6 @@ HFMF - Unlimited HFMF Managed Futures ETF
 HFND - Unlimited HFND Multi-Strategy Return Tracker ETF
 HFRO - Highland Opportunities and Income Fund Common Shares of Beneficial Interest
 HFSI - Hartford Strategic Income ETF
-HFSP - TradersAI Large Cap Equity & Cash ETF
 HFWA - Heritage Financial Corporation - Common Stock
 HFXI - NYLIM FTSE International Equity Currency Neutral ETF
 HG - Hamilton Insurance Group, Ltd. Class B Common Shares
@@ -5438,7 +5448,6 @@ HYUP - Xtrackers High Beta High Yield Bond ETF
 HYXF - iShares ESG Advanced High Yield Corporate Bond ETF
 HYZD - WisdomTree Interest Rate Hedged High Yield Bond Fund
 HZN - Bright Horizon Energy Corporation Common Stock
-HZO - MarineMax, Inc.  (FL) Common Stock
 IA - Innovative Solutions and Support, Inc. - Common Stock
 IACL - GraniteShares US 100 Autocallable Income ETF
 IACO - Idea Acquisition Corp. - Class A Ordinary Shares
@@ -5513,7 +5522,6 @@ IBKR - Interactive Brokers Group, Inc. - Class A Common Stock
 IBLC - iShares Blockchain and Tech ETF
 IBLY - FT Vest Equity Target Income Plus 0-3 Month Treasury ETF
 IBM - International Business Machines Corporation Common Stock
-IBMO - iShares iBonds Dec 2026 Term Muni Bond ETF
 IBMP - iShares iBonds Dec 2027 Term Muni Bond ETF
 IBMQ - iShares iBonds Dec 2028 Term Muni Bond ETF
 IBMR - iShares iBonds Dec 2029 Term Muni Bond ETF
@@ -5883,6 +5891,7 @@ IQDY - Northern Trust International Quality Dividend Dynamic ETF
 IQEE - Invesco Emerging Markets Enhanced ETF
 IQEI - Invesco International Developed Enhanced ETF
 IQEL - Invesco U.S. Large Cap Enhanced ETF
+IQES - Invesco U.S. Small Cap Enhanced ETF
 IQGR - Astoria International Quality Growth Kings ETF
 IQHI - NYLIM MacKay High Income ETF
 IQI - Invesco Quality Municipal Income Trust Common Stock
@@ -6225,7 +6234,7 @@ JPIE - JPMorgan Income ETF
 JPIN - JPMorgan Diversified Return International Equity ETF
 JPLD - JPMorgan Limited Duration Bond ETF
 JPM - JP Morgan Chase & Co. Common Stock
-JPMB - JPMorgan USD Emerging Markets Sovereign Bond ETF
+JPMB - JPMorgan Active USD Emerging Markets Bond ETF
 JPME - JPMorgan Diversified Return U.S. Mid Cap Equity ETF
 JPND - MicroSectors -3x Short Japan ETNs
 JPNU - MicroSectors 3x Long Japan ETNs
@@ -7042,6 +7051,7 @@ MDB - MongoDB, Inc. - Class A Common Stock
 MDBH - MDB Capital Holdings, LLC - Class A common 
 MDCR - Pacer Swan SOS Moderate December ETF
 MDCX - Medicus Pharma Ltd. - Common Stock
+MDCXW - Medicus Pharma Ltd. - Warrant
 MDEV - First Trust Indxx Medical Devices ETF
 MDGL - Madrigal Pharmaceuticals, Inc. - Common Stock
 MDIA - Mediaco Holding Inc. - Class A Common Stock
@@ -7278,6 +7288,7 @@ MMT - Aberdeen Multi-Market Income Fund Common Shares of Beneficial Interest
 MMTM - State Street SPDR S&P 1500 Momentum Tilt ETF
 MMTX - Miluna Acquisition Corp - Class A Ordinary Shares
 MMTXU - Miluna Acquisition Corp - Units
+MMTXW - Miluna Acquisition Corp - Warrant
 MMU - Western Asset Managed Municipals Fund, Inc. Common Stock
 MMYT - MakeMyTrip Limited - Ordinary Shares
 MN - Corgi MANGOS ETF
@@ -7580,6 +7591,7 @@ MYSZ - My Size, Inc. - Common Stock
 MYX - Maywood Acquisition Corp. 2 - Class A Ordinary Share
 MYXXR - Maywood Acquisition Corp. 2 - Rights
 MYXXU - Maywood Acquisition Corp. 2 - Units
+MYXXW - Maywood Acquisition Corp. 2 - Warrants
 MYY - ProShares Short MidCap400
 MZTI - The Marzetti Company - Common Stock
 MZYX - MOZAYYX Acquisition Corp. Class A Ordinary Shares
@@ -7664,6 +7676,7 @@ NCMI - National CineMedia, Inc. - Common Stock
 NCNA - NuCana plc - American Depositary Shares
 NCNO - nCino, Inc. - Common Stock
 NCO - Southern Cross Acquisition I Corp. - Ordinary Shares
+NCOOR - Southern Cross Acquisition I Corp. - Rights
 NCOOU - Southern Cross Acquisition I Corp. - Units
 NCOOW - Southern Cross Acquisition I Corp. - Warrants
 NCPB - Nuveen Core Plus Bond ETF
@@ -7743,7 +7756,6 @@ NFTY - First Trust India Nifty 50 Equal Weight ETF
 NFX - Corgi NFLX 2x Daily ETF
 NFXL - Direxion Daily NFLX Bull 2X ETF
 NFXS - Direxion Daily NFLX Bear 1X ETF
-NG - Novagold Resources Inc.
 NGEN - NervGen Pharma Corp. - Common stock
 NGG - National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares
 NGHT - Nicholas Bitcoin and Treasuries AfterDark ETF
@@ -8277,7 +8289,7 @@ OPER - ETF ClearShares Ultra-Short Maturity ETF
 OPEX - Tradr 2X Long OPEN Daily ETF
 OPFI - OppFi Inc. Class A Common Stock
 OPHC - OptimumBank Holdings, Inc. Common Stock
-OPHI - CollPlant Biotechnologies Ltd. - Ordinary Shares
+OPHI - OptiPhi Computing Ltd. - Ordinary Shares
 OPI - Office Properties Income Trust - Common shares of beneficial interest
 OPK - Opko Health, Inc. - Common Stock
 OPLN - OPENLANE, Inc. Common Stock
@@ -8508,7 +8520,6 @@ PBQQ - PGIM Laddered Nasdaq-100 Buffer 12 ETF
 PBR - Petroleo Brasileiro S.A. Petrobras ADS
 PBSC - Pacer Barings Secured Credit Flex ETF
 PBSE - PGIM S&P 500 Buffer 20 ETF - September
-PBT - Permian Basin Royalty Trust Common Stock
 PBTP - Invesco 0-5 Yr US TIPS ETF
 PBUB - Portfolio Building Block US Banks ETF
 PBUS - Invesco MSCI USA ETF
@@ -8580,6 +8591,7 @@ PEB - Pebblebrook Hotel Trust Common Shares of Beneficial Interest
 PEBK - Peoples Bancorp of North Carolina, Inc. - Common Stock
 PEBO - Peoples Bancorp Inc. - Common Stock
 PECE - Peace Acquisition Corp - Ordinary Shares
+PECER - Peace Acquisition Corp - Right
 PECEU - Peace Acquisition Corp - Units
 PECEW - Peace Acquisition Corp - Warrant
 PECO - Phillips Edison & Company, Inc. - Common Stock
@@ -9090,6 +9102,7 @@ Q - Qnity Electronics, Inc. Common Stock
 QABA - First Trust NASDAQ ABA Community Bank Index Fund
 QADR - QDRO Acquisition Corp. - Class A Ordinary Shares
 QADRU - QDRO Acquisition Corp. - Units
+QADRW - QDRO Acquisition Corp. - Warrant
 QAI - NYLIM Hedge Multi-Strategy Tracker ETF
 QALT - SEI DBi Multi-Strategy Alternative ETF
 QARP - Xtrackers Russell 1000 US Quality at a Reasonable Price ETF ETF
@@ -9783,6 +9796,7 @@ SAH - Sonic Automotive, Inc. Common Stock
 SAIA - Saia, Inc. - Common Stock
 SAIC - Science Applications International Corporation - Common Stock
 SAIH - SAIHEAT Limited - Class A Ordinary Shares
+SAIHW - SAIHEAT Limited - Warrant
 SAIL - SailPoint, Inc. - Common Stock
 SAIQ - WISeSat.Space Holdings Corp. - Ordinary Shares
 SAJ - Saratoga Investment Corp 8.00% Notes due 2027
@@ -10580,7 +10594,6 @@ SSPC - Leverage Shares 2X Short SPCX Daily ETF
 SSPY - Stratified LargeCap Index ETF
 SSRM - SSR Mining Inc. - Common Stock
 SSS - CYBER HORNET S&P 500 and Solana 75/25 Strategy ETF
-SST - System1, Inc. Class A Common Stock
 SSTK - Shutterstock, Inc. Common Stock
 SSUS - Day Hagan Smart Sector ETF
 SSXU - Day Hagan Smart Sector International ETF
@@ -10734,6 +10747,7 @@ SXQG - ETC 6 Meridian Quality Growth ETF
 SXT - Sensient Technologies Corporation Common Stock
 SXTC - China SXT Pharmaceuticals, Inc. - Class A Ordinary Shares
 SXTP - 60 Degrees Pharmaceuticals, Inc. - Common Stock
+SXTPW - 60 Degrees Pharmaceuticals, Inc. - Warrant
 SY - So-Young International Inc. - American Depository Shares
 SYBT - Stock Yards Bancorp, Inc. - Common Stock
 SYF - Synchrony Financial Common Stock
@@ -11675,7 +11689,6 @@ VAC - Marriott Vacations Worldwide Corporation Common Stock
 VAI - Valor Energy Incorporated - Common Stock
 VAIC - VegaShares US Equity Autocallable Conservative Income ETF
 VAIE - VegaShares US Equity Autocallable Income ETF
-VAL - Valaris Limited Common Shares
 VALE - VALE S.A.  American Depositary Shares Each Representing one common share
 VALN - Valneva SE - American Depositary Shares
 VALQ - American Century U.S. Quality Value ETF
@@ -12110,6 +12123,7 @@ WHG - Westwood Holdings Group Inc Common Stock
 WHK - WhiteHawk Minerals Corp Class A Common Stock
 WHLR - Wheeler Real Estate Investment Trust, Inc. - Common Stock
 WHLRD - Wheeler Real Estate Investment Trust, Inc. - Series D Cumulative Preferred Stock
+WHLRL - Wheeler Real Estate Investment Trust, Inc. - 7.00% Senior Subordinated Convertible Notes Due 2031
 WHLRP - Wheeler Real Estate Investment Trust, Inc. - Series B Preferred Stock
 WHR - Whirlpool Corporation Common Stock
 WHWK - Whitehawk Therapeutics, Inc. - Common Stock
