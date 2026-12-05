@@ -345,7 +345,6 @@ AHLT - AHL Trend ETF
 AHMA - Ambitions Enterprise Management Co. L.L.C - Class A Ordinary Shares
 AHR - American Healthcare REIT, Inc. Common Stock
 AHRT - AH Realty Trust, Inc. Common Stock
-AHT - Ashford Hospitality Trust Inc Common Stock
 AHYB - American Century Select High Yield ETF
 AHYM - Allspring High Yield Municipal Bond Fund ETF
 AI - C3.ai, Inc. Class A Common Stock
@@ -1904,6 +1903,7 @@ CAPR - Capricor Therapeutics, Inc. - Common Stock
 CAPS - Capstone Holding Corp. - Common Stock
 CAQ - Cambridge Acquisition Corp. - Class A Ordinary Shares
 CAQUU - Cambridge Acquisition Corp. - Unit
+CAQUW - Cambridge Acquisition Corp. - Warrants
 CAR - Avis Budget Group, Inc. - Common Stock
 CARD - MAX Auto Industry -3x Inverse Leveraged ETN
 CARE - Carter Bankshares, Inc. - Common Stock
@@ -2521,6 +2521,7 @@ CRAI - CRA International,Inc. - Common Stock
 CRAK - VanEck Oil Refiners ETF
 CRAM - Defiance China Memory ETF
 CRAN - Crane Harbor Acquisition Corp. II - Class A Ordinary Shares
+CRANR - Crane Harbor Acquisition Corp. II - Rights
 CRANU - Crane Harbor Acquisition Corp. II - Units
 CRAQ - Cal Redwood Acquisition Corp. - Class A Ordinary Shares
 CRAQR - Cal Redwood Acquisition Corp. - Right
@@ -6146,7 +6147,7 @@ JFLX - JPMorgan Flexible Debt ETF
 JFR - Nuveen Floating Rate Income Fund Common Stock
 JFU - 9F Inc. - American Depositary Shares
 JG - Aurora Mobile Limited - American Depositary Shares
-JGH - Nuveen Global High Income Fund Common Shares of Beneficial Interest
+JGH - Nuveen Global Credit Income Fund Common Shares of Beneficial Interest
 JGLO - JPMorgan Global Select Equity ETF
 JGRO - JPMorgan Active Growth ETF
 JGRW - Jensen Quality Growth ETF
@@ -6586,6 +6587,7 @@ LCCCU - Lakeshore Acquisition III Corp. - Unit
 LCDS - JPMorgan Fundamental Data Science Large Core ETF
 LCF - Touchstone US Large Cap Focused ETF
 LCFY - Locafy Limited - Ordinary Share
+LCFYW - Locafy Limited - Warrant
 LCID - Lucid Group, Inc. - Common Stock
 LCII - LCI Industries
 LCIV - Logan Capital International ETF
@@ -7581,7 +7583,6 @@ MYMJ - State Street My2030 Municipal Bond ETF
 MYMK - State Street My2031 Municipal Bond ETF
 MYML - State Street My2032 Municipal Bond ETF
 MYN - Blackrock MuniYield New York Quality Fund, Inc.Common Stock
-MYND - Mynd.ai, Inc. American Depositary Shares
 MYO - Myomo Inc. Common Stock
 MYPS - PLAYSTUDIOS, Inc.  - Class A Common Stock
 MYRG - MYR Group, Inc. - Common Stock
@@ -7598,7 +7599,7 @@ NAAS - NaaS Technology Inc. - American Depositary Shares
 NABL - N-able, Inc. Common Stock
 NAC - Nuveen California Quality Municipal Income Fund
 NACP - Impact Shares NAACP Minority Empowerment ETF
-NAD - Nuveen Quality Municipal Income Fund Common Stock
+NAD - Nuveen Municipal Income Fund Shares of Beneficial Interest
 NAGE - Niagen Bioscience, Inc. - Common Stock
 NAII - Natural Alternatives International, Inc. - Common Stock
 NAIL - Direxion Daily Homebuilders & Supplies Bull 3X ETF
@@ -7696,7 +7697,7 @@ NDOW - Anydrus Advantage ETF
 NDRA - ENDRA Life Sciences Inc. - Common Stock
 NDSN - Nordson Corporation - Common Stock
 NE - Noble Corporation plc A Ordinary Shares
-NEA - Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01
+NEA - Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest
 NEAR - iShares Short Duration Bond Active ETF
 NEBX - Tradr 2X Long NBIS Daily ETF
 NECB - NorthEast Community Bancorp, Inc. - Common Stock
@@ -7826,7 +7827,7 @@ NMCO - Nuveen Municipal Credit Opportunities Fund Common Shares
 NMFC - New Mountain Finance Corporation - Common Stock
 NMFCZ - New Mountain Finance Corporation - 8.250% Notes due 2028
 NMG - Nouveau Monde Graphite Inc. Common Shares
-NMI - Nuveen Municipal Income Fund, Inc. Common Stock
+NMI - Nuveen Municipal High Income Fund, Inc. Common Stock
 NMIH - NMI Holdings Inc - Common Stock
 NML - Neuberger Energy Infrastructure and Income Fund Inc. Common Stock
 NMM - Navios Maritime Partners LP Common Units Representing Limited Partner Interests
@@ -7884,7 +7885,7 @@ NPACU - New Providence Acquisition Corp. III - Units
 NPACW - New Providence Acquisition Corp. III - Warrants
 NPB - Northpointe Bancshares, Inc. Common Stock
 NPCE - Neuropace, Inc. - Common Stock
-NPCT - Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest
+NPCT - Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest
 NPFD - Nuveen Variable Rate Preferred & Income Fund Common Shares
 NPFE - NPF Core Equity ETF
 NPFI - Nuveen Preferred and Income ETF
@@ -8300,7 +8301,7 @@ OPP - RiverNorth/DoubleLine Strategic Opportunity Fund, Inc. Common Stock
 OPPE - WisdomTree European Opportunities Fund
 OPPG - WisdomTree GeoAlpha Opportunities Fund
 OPPJ - WisdomTree Japan Opportunities Fund
-OPRA - Opera Limited - American Depositary Shares
+OPRA - Opera Limited - Ordinary Shares
 OPRT - Oportun Financial Corporation - common stock
 OPRX - OptimizeRx Corporation - Common Stock
 OPTC - Themes Optical ETF
@@ -8851,6 +8852,7 @@ POLEW - Andretti Acquisition Corp. II - Warrant
 POM - POMDOCTOR LIMITED - Class A Ordinary Shares
 POMG - PRIMECAP Odyssey Discovery ETF
 PONO - Pono Capital Four, Inc. - Class A Ordinary Shares
+PONOR - Pono Capital Four, Inc. - Rights
 PONOU - Pono Capital Four, Inc. - Units
 PONY - Pony AI Inc. - American Depositary Shares
 POOL - Pool Corporation - Common Stock
@@ -10578,6 +10580,7 @@ SSBI - Summit State Bank - Common Stock
 SSCP - SMART Small Cap ETF
 SSD - Simpson Manufacturing Company, Inc. Common Stock
 SSEA - Starry Sea Acquisition Corp - Ordinary Shares
+SSEAR - Starry Sea Acquisition Corp - Rights
 SSEAU - Starry Sea Acquisition Corp - Unit
 SSFI - Day Hagan Smart Sector Fixed Income ETF
 SSG - ProShares UltraShort Semiconductors
@@ -10715,6 +10718,7 @@ SVIA - Silvia, Inc. - Common Stock
 SVIAW - Silvia, Inc. - Warrant.
 SVIV - Spring Valley Acquisition Corp. IV - Class A Ordinary Shares
 SVIVU - Spring Valley Acquisition Corp. IV - Units
+SVIVW - Spring Valley Acquisition Corp. IV - Warrants
 SVIX - -1x Short VIX Futures ETF
 SVM - Silvercorp Metals Inc. Common Shares
 SVOL - Simplify Volatility Premium ETF
@@ -10801,6 +10805,7 @@ TARS - Tarsus Pharmaceuticals, Inc. - Common Stock
 TASK - TaskUs, Inc. - Class A Common Stock
 TATT - TAT Technologies Ltd. - Ordinary Shares
 TAVI - Tavia Acquisition Corp. - Ordinary Shares
+TAVIR - Tavia Acquisition Corp. - Right
 TAVIU - Tavia Acquisition Corp. - Unit
 TAWN - MicroSectors 3x Long Taiwan ETNs
 TAX - Cambria Tax Aware ETF
