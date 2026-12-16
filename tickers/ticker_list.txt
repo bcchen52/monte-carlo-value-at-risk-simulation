@@ -646,7 +646,6 @@ AOUT - American Outdoor Brands, Inc. - Common Stock
 AP - Ampco-Pittsburgh Corporation Common Stock
 APA - APA Corporation - Common Stock
 APAC - StoneBridge Acquisition II Corporation - Class A Ordinary Shares
-APACR - StoneBridge Acquisition II Corporation - Rights
 APACU - StoneBridge Acquisition II Corporation - Units
 APAM - Artisan Partners Asset Management Inc. Class A Common Stock
 APC - ARKO Petroleum Corp. - Class A Common Stock
@@ -699,6 +698,7 @@ APT - Alpha Pro Tech, Ltd. Common Stock
 APTV - Aptiv PLC Ordinary Shares
 APUE - ActivePassive U.S. Equity ETF
 APUR - Aperture AC - Class A Ordinary Shares
+APURR - Aperture AC - Rights
 APUS - Apimeds Pharmaceuticals US, Inc. Common Stock
 APVO - Aptevo Therapeutics Inc. - Common Stock
 APWC - Asia Pacific Wire & Cable Corporation Limited  - Common shares, Par value .01 per share
@@ -1257,6 +1257,7 @@ BEPC - Brookfield Renewable Corporation Brookfield Renewable Corporation Class A
 BEPH - Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes
 BEPI - Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes
 BEPJ - Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes
+BERK - VistaShares Berkshire Select ETF
 BERZ - MicroSectors FANG & Innovation -3x Inverse Leveraged ETN
 BESF - Bastion Energy ETF
 BESO - GSR Crypto Core3 ETF
@@ -1661,7 +1662,6 @@ BRZL - MicroSectors 3x Long Brazil ETNs
 BRZU - Direxion Daily Brazil Bull 2X ETF
 BRZX - Corgi Brazil 2x Daily ETF
 BSAA - BEST SPAC I Acquisition Corp. - Class A Ordinary Shares
-BSAAR - BEST SPAC I Acquisition Corp. - Rights
 BSAAU - BEST SPAC I Acquisition Corp. - Unit
 BSAC - Banco Santander - Chile ADS
 BSBK - Bogota Financial Corp. - Common Stock
@@ -2527,7 +2527,6 @@ CRAI - CRA International,Inc. - Common Stock
 CRAK - VanEck Oil Refiners ETF
 CRAM - Defiance China Memory ETF
 CRAN - Crane Harbor Acquisition Corp. II - Class A Ordinary Shares
-CRANR - Crane Harbor Acquisition Corp. II - Rights
 CRANU - Crane Harbor Acquisition Corp. II - Units
 CRAQ - Cal Redwood Acquisition Corp. - Class A Ordinary Shares
 CRAQR - Cal Redwood Acquisition Corp. - Right
@@ -4084,7 +4083,6 @@ FGI - FGI Industries Ltd. - Ordinary Shares
 FGII - FG Imperii Acquisition Corp. - Class A Ordinary Shares
 FGIIU - FG Imperii Acquisition Corp. - Units
 FGIIW - FG Imperii Acquisition Corp. - Warrants
-FGIWW - FGI Industries Ltd. - warrant
 FGL - Founder Group Limited - Class A Ordinary Shares
 FGM - First Trust Germany AlphaDEX Fund
 FGN - F&G Annuities & Life, Inc. 7.950% Senior Notes due 2053
@@ -5344,7 +5342,6 @@ HSAI - Hesai Group - American Depositary Share
 HSBC - HSBC Holdings, plc. Common Stock
 HSBH - HSBC Holdings plc ADRhedged
 HSCS - HeartSciences Inc. - Common Stock
-HSCSW - HeartSciences Inc. - Warrant
 HSCZ - iShares Currency Hedged MSCI EAFE Small-Cap ETF
 HSDT - Solana Company - Class A Common Stock
 HSEP - Corgi U.S. Equities 100% Structured Buffer ETF - September Series
@@ -6712,6 +6709,7 @@ LILAK - Liberty Latin America Ltd. - Class C Common Stock
 LILAP - Liberty Latin America Ltd. - 9.0% Fixed Rate Cumulative Perpetual Redeemable Series A Preference Shares
 LIME - Neutron Holdings, Inc. - Common Stock
 LIMN - Liminatus Pharma, Inc. - Class A Common Stock
+LIMNW - Liminatus Pharma, Inc. - Warrants
 LIN - Linde plc - Ordinary Shares
 LINC - Lincoln Educational Services Corporation - Common Stock
 LIND - Lindblad Expeditions Holdings Inc.  - Common Stock
@@ -6720,6 +6718,7 @@ LINK - Interlink Electronics, Inc. - Common Stock
 LINT - Direxion Daily INTC Bull 2X ETF
 LION - Lionsgate Studios Corp Common Shares
 LIQT - LiqTech International, Inc. - Common Stock
+LIS - LIS Technologies Inc. - Common Stock
 LIT - Global X Lithium & Battery Tech ETF
 LITB - LightInTheBox Holding Co., Ltd. American Depositary Shares, each representing twelve ordinary shares
 LITC - Corgi LITE 2x Daily ETF
@@ -6769,6 +6768,7 @@ LNT - Alliant Energy Corporation - Common Stock
 LNTH - Lantheus Holdings, Inc. - Common Stock
 LNZA - LanzaTech Global, Inc. - Common Stock
 LNZAW - LanzaTech Global, Inc. - Warrant
+LO - Corgi Bloomberg U.S. Low Volatility ETF
 LOAN - Manhattan Bridge Capital, Inc - Common Stock
 LOAR - Loar Holdings Inc. Common Stock
 LOB - Live Oak Bancshares, Inc. Common Stock
@@ -7239,6 +7239,7 @@ MJUN - Pacer Swan SOS Moderate June ETF
 MKAM - MKAM ETF
 MKC - McCormick & Company, Incorporated Common Stock
 MKDW - MKDWELL Tech Inc. - Ordinary Shares
+MKDWW - MKDWELL Tech Inc. - Warrants
 MKL - Markel Group Inc. Common Stock
 MKLY - McKinley Acquisition Corporation - Class A Ordinary Shares
 MKLYR - McKinley Acquisition Corporation - Rights
@@ -7441,6 +7442,7 @@ MSGK - MSG Knickerbockers Corp. Class A Common Stock
 MSGM - Motorsport Games Inc. - Class A Common Stock
 MSGR - MSG Rangers Corp. Class A Common Stock
 MSI - Motorola Solutions, Inc. Common Stock
+MSIB - Direxion MSFT Defined Income Boost ETF
 MSIF - MSC Income Fund, Inc. Common Stock
 MSIX - Corgi MSI 2x Daily ETF
 MSLC - Morgan Stanley Pathway Large Cap Equity ETF
@@ -7492,6 +7494,7 @@ MTGG - MayTech Global Growth ETF
 MTGP - WisdomTree Mortgage Plus Bond Fund
 MTH - Meritage Homes Corporation Common Stock
 MTLS - Materialise NV - American Depositary Shares
+MTLX - Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF
 MTN - Vail Resorts, Inc. Common Stock
 MTNB - Matinas Biopharma Holdings, Inc. Common Stock
 MTNE - CH4 Natural Solutions Corporation Class A Ordinary Shares
@@ -7691,6 +7694,7 @@ NCMI - National CineMedia, Inc. - Common Stock
 NCNA - NuCana plc - American Depositary Shares
 NCNO - nCino, Inc. - Common Stock
 NCO - Southern Cross Acquisition I Corp. - Ordinary Shares
+NCOOR - Southern Cross Acquisition I Corp. - Rights
 NCOOU - Southern Cross Acquisition I Corp. - Units
 NCOOW - Southern Cross Acquisition I Corp. - Warrants
 NCPB - Nuveen Core Plus Bond ETF
@@ -7848,7 +7852,6 @@ NMIH - NMI Holdings Inc - Common Stock
 NML - Neuberger Energy Infrastructure and Income Fund Inc. Common Stock
 NMM - Navios Maritime Partners LP Common Units Representing Limited Partner Interests
 NMP - NMP Acquisition Corp. - Class A Ordinary Shares
-NMPAR - NMP Acquisition Corp. - Right
 NMPAU - NMP Acquisition Corp. - Units
 NMR - Nomura Holdings Inc ADR American Depositary Shares
 NMRA - Neumora Therapeutics, Inc. - Common Stock
@@ -7956,6 +7959,9 @@ NSTR - NorthStar Earth & Space Enterprises, Inc. Common Shares
 NSYS - Nortech Systems Incorporated - Common Stock
 NTAL - GraniteShares 2x Long NTAP Daily ETF
 NTAP - NetApp, Inc. - Common Stock
+NTAQ - KRAKacquisition Corp - Class A Ordinary Shares
+NTAQU - KRAKacquisition Corp - Unit
+NTAQW - KRAKacquisition Corp - Warrants
 NTB - Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares
 NTCL - NETCLASS TECHNOLOGY INC - Class A Ordinary Shares
 NTCR - Nuveen Technology & Infrastructure Credit ETF
@@ -9301,7 +9307,6 @@ QUIK - QuickLogic Corporation - Common Stock
 QUIT - Achieve Life Sciences, Inc.  - Common Shares
 QUIZ - Zacks Quality International ETF
 QUMS - Quantumsphere Acquisition Corp. - Ordinary Shares
-QUMSR - Quantumsphere Acquisition Corp. - Rights
 QUMSU - Quantumsphere Acquisition Corp. - Units
 QURE - uniQure N.V. - Ordinary Shares
 QUS - State Street SPDR MSCI USA StrategicFactors ETF
@@ -11173,6 +11178,7 @@ TOMZ - TOMI Environmental Solutions, Inc. - Common Stock
 TONT - Graf Global Corp. Class A ordinary shares
 TONX - TON Strategy Company - Common Stock
 TOON - Kartoon Studios, Inc. Common Stock
+TOOO - Corgi Bloomberg 2000 ETF
 TOP - TOP Financial Group Limited - Class A Ordinary Shares
 TOPC - iShares S&P 500 3% Capped ETF
 TOPP - Toppoint Holdings Inc. Common Stock
@@ -12240,6 +12246,7 @@ WSO - Watsco, Inc. Common Stock
 WSPC - WisdomTree Space Economy Fund
 WST - West Pharmaceutical Services, Inc. Common Stock
 WSTN - Westin Acquisition Corp - Class A Ordinary Share
+WSTNR - Westin Acquisition Corp - Right
 WSTNU - Westin Acquisition Corp - Units
 WT - WisdomTree, Inc. Common Stock
 WTAI - WisdomTree Artificial Intelligence and Innovation Fund
@@ -12272,6 +12279,7 @@ WU - Western Union Company (The) Common Stock
 WUGI - AXS Esoterica NextG Economy ETF
 WULF - TeraWulf Inc. - Common Stock
 WULX - Tradr 2X Long WULF Daily ETF
+WUN - Corgi Bloomberg U.S. 100 ETF
 WVE - Wave Life Sciences, Inc. - Common Stock
 WVVI - Willamette Valley Vineyards, Inc. - Common Stock
 WVVIP - Willamette Valley Vineyards, Inc. - Series A Redeemable Preferred Stock
