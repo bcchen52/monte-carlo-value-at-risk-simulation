@@ -177,6 +177,7 @@ ACYS - FT Vest Laddered Autocallable Barrier & Resilient Income ETF
 AD - Array Digital Infrastructure, Inc. Common Shares
 ADAC - American Drive Acquisition Company - Class A Ordinary Shares
 ADACU - American Drive Acquisition Company - Units
+ADACW - American Drive Acquisition Company - Warrant
 ADAG - Adagene Inc. - ADS, each representing 1.25 ordinary shares
 ADAM - Adamas Trust, Inc. - Common Stock
 ADAMG - Adamas Trust, Inc. - 9.125% Senior Notes Due 2030
@@ -1242,6 +1243,7 @@ BEGS - Rareview 2x Bull Cryptocurrency & Precious Metals ETF
 BEKE - KE Holdings Inc American Depositary Shares (each representing three Class A Ordinary Shares)
 BELFA - Bel Fuse Inc. - Class A Common Stock
 BELFB - Bel Fuse Inc. - Class B Common Stock
+BELW - Airo Bellwether ETF
 BEMB - iShares J.P. Morgan Broad USD Emerging Markets Bond ETF
 BEMD - BNY Mellon Emerging Markets Debt ETF
 BEN - Franklin Templeton, Inc. Common Stock
@@ -2045,6 +2047,7 @@ CDRE - Cadre Holdings, Inc. Common Stock
 CDRO - Codere Online Luxembourg, S.A. - Ordinary Shares
 CDT - CDT Equity Inc. - Common Stock
 CDTG - CDT Environmental Technology Investment Holdings Limited - ordinary shares
+CDTTW - CDT Equity Inc. - Warrant
 CDW - CDW Corporation - Common Stock
 CDX - Simplify High Yield ETF
 CDXS - Codexis, Inc. - Common Stock
@@ -3644,6 +3647,7 @@ ERIC - Ericsson - American Depositary Shares each representing 1 underlying Clas
 ERIE - Erie Indemnity Company - Class A Common Stock
 ERII - Energy Recovery, Inc. - Common Stock
 ERNA - Ernexa Therapeutics Inc. - Common Stock
+ERNAW - Ernexa Therapeutics Inc. - Warrants
 ERO - Ero Copper Corp. Common Shares
 EROC - ERock, Inc. Class A Common Stock
 EROK - EagleRock Land, LLC Class A shares representing limited liability company interests
@@ -4888,6 +4892,7 @@ GPACU - General Purpose Acquisition Corp. - Units
 GPACW - General Purpose Acquisition Corp. - Warrant
 GPAT - GP-Act III Acquisition Corp. - Class A Ordinary Share
 GPATU - GP-Act III Acquisition Corp. - Units
+GPATW - GP-Act III Acquisition Corp. - Warrants
 GPC - Genuine Parts Company Common Stock
 GPCR - Structure Therapeutics Inc. - American Depositary Shares
 GPGI - GPGI, Inc. Class A Common Stock
@@ -5711,6 +5716,7 @@ ILF - iShares Latin America 40 ETF
 ILIT - iShares Lithium Miners and Producers ETF
 ILLU - Illumination Acquisition Corp I - Class A Ordinary Shares
 ILLUU - Illumination Acquisition Corp I - Units
+ILLUW - Illumination Acquisition Corp I - Warrant
 ILMN - Illumina, Inc. - Common Stock
 ILOW - AB International Low Volatility Equity ETF
 ILPT - Industrial Logistics Properties Trust - Common Shares of Beneficial Interest
@@ -7720,6 +7726,7 @@ NEO - NeoGenomics, Inc. - Common Stock
 NEOG - Neogen Corporation - Common Stock
 NEON - Neonode Inc. - Common Stock
 NEOV - NeoVolta Inc. - Common Stock
+NEOVW - NeoVolta Inc. - Warrant
 NEPH - Nephros, Inc. - Common Stock
 NERV - Minerva Neurosciences, Inc - Common Stock
 NESR - National Energy Services Reunited Corp - Ordinary Shares
@@ -11768,7 +11775,6 @@ VELO - Velo3D, Inc. - Common stock
 VEM - Virtus Emerging Markets Dividend ETF
 VEMB - Vanguard Emerging Markets Bond Active ETF
 VEMY - Virtus Stone Harbor Emerging Markets High Yield Bond ETF
-VEN - Teucrium Venezuela Future Opportunities ETF
 VENU - Venu Holding Corporation Common Stock
 VEON - VEON Ltd. - American Depositary Shares
 VERA - Vera Therapeutics, Inc. - Class A Common Stock
@@ -11888,6 +11894,7 @@ VNLA - Janus Henderson Short Duration Income ETF
 VNM - VanEck Vietnam ETF
 VNME - Vendome Acquisition Corporation I - Class A Ordinary Shares
 VNMEU - Vendome Acquisition Corporation I - Unit
+VNMEW - Vendome Acquisition Corporation I - Warrant
 VNO - Vornado Realty Trust Common Stock
 VNOM - Viper Energy, Inc.  - Class A Common Stock
 VNQ - Vanguard Real Estate ETF
