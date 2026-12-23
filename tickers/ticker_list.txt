@@ -1179,6 +1179,7 @@ BCFN - Baron Financials ETF
 BCG - Binah Capital Group, Inc. - Common Stock
 BCGD - Baron Global Durable Advantage ETF
 BCGS - Bancreek Global Select ETF
+BCGWW - Binah Capital Group, Inc. - Warrants
 BCH - Banco De Chile ADS
 BCHP - Principal Focused Blue Chip ETF
 BCHT - Birchtech Corp. Common Stock
@@ -2266,7 +2267,6 @@ CLF - Cleveland-Cliffs Inc. Common Stock
 CLFD - Clearfield, Inc. - Common Stock
 CLH - Clean Harbors, Inc. Common Stock
 CLIK - Click Holdings Limited - Ordinary Share
-CLIM - Climate Global - Climate Resilient REIT Index ETF
 CLIP - Global X 1-3 Month T-Bill ETF
 CLIR - ClearSign Technologies Corporation - Common Stock
 CLLS - Cellectis S.A. - American Depositary Shares
@@ -2624,7 +2624,6 @@ CSR - D/B/A Centerspace Common Stock
 CSRA - Cohen & Steers Real Assets Active ETF
 CSRE - Cohen & Steers Real Estate Active ETF
 CSSD - Cohen & Steers Short Duration Preferred and Income Active ETF
-CSTE - Caesarstone Ltd. - Ordinary Shares
 CSTK - Invesco Comstock Contrarian Equity ETF
 CSTL - Castle Biosciences, Inc. - Common stock
 CSTM - Constellium SE Ordinary Shares (France)
@@ -3327,7 +3326,6 @@ EC - Ecopetrol S.A. American Depositary Shares
 ECAT - BlackRock ESG Capital Allocation Term Trust Common Shares of Beneficial Interest
 ECBK - ECB Bancorp, Inc. - Common Stock
 ECC - Eagle Point Credit Company Common Share of Beneficial Interest
-ECCC - Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031
 ECCU - Eagle Point Credit Company 7.75% Notes due 2030
 ECCV - Eagle Point Credit Company 5.375% Notes due 2029
 ECF - Ellsworth Growth and Income Fund Ltd.
@@ -3424,6 +3422,7 @@ EGG - Enigmatig Limited Class A Ordinary Shares
 EGGQ - NestYield Visionary ETF
 EGGS - NestYield Total Return Guard ETF
 EGGY - NestYield Dynamic Income ETF
+EGGZ - NestYield Active Treasury Income ETF
 EGHA - EGH Acquisition Corp. - Class A ordinary shares
 EGHAR - EGH Acquisition Corp. - rights
 EGHAU - EGH Acquisition Corp. - Unit
@@ -5014,6 +5013,7 @@ GTEC - Greenland Technologies Holding Corporation - Class A Ordinary Shares
 GTEK - Goldman Sachs Future Tech Leaders Equity ETF
 GTEN - Gores Holdings X, Inc. - Class A ordinary shares
 GTENU - Gores Holdings X, Inc. - Units
+GTENW - Gores Holdings X, Inc. - Warrants
 GTERA - Globa Terra Acquisition Corporation - Class A Ordinary Shares
 GTERR - Globa Terra Acquisition Corporation - Rights
 GTERU - Globa Terra Acquisition Corporation - Units
@@ -5310,6 +5310,7 @@ HOWL - Werewolf Therapeutics, Inc. - Common Stock
 HOYY - GraniteShares YieldBOOST HOOD ETF
 HP - Helmerich & Payne, Inc. Common Stock
 HPAI - Helport AI Limited - Ordinary Shares
+HPAIW - Helport AI Limited - Warrants
 HPE - Hewlett Packard Enterprise Company Common Stock
 HPEL - Leverage Shares 2X Long HPE Daily ETF
 HPF - John Hancock Pfd Income Fund II Pfd Income Fund II
@@ -6334,7 +6335,6 @@ KBFR - Innovator U.S. Small Cap Managed 10 Buffer ETF
 KBH - KB Home Common Stock
 KBON - Karbon Capital Partners Corp. - Class A Ordinary Shares
 KBONU - Karbon Capital Partners Corp. - Units
-KBONW - Karbon Capital Partners Corp. - Warrant
 KBR - KBR, Inc. Common Stock
 KBSX - FST Corp. - Ordinary Shares
 KBTY - Guinness Atkinson K-Beauty ETF
@@ -7125,7 +7125,6 @@ METV - Roundhill Metaverse ETF
 METW - Roundhill META WeeklyPay ETF
 MEVO - M Evo Global Acquisition Corp II - Class A Ordinary Shares
 MEVOU - M Evo Global Acquisition Corp II - Units
-MEVOW - M Evo Global Acquisition Corp II - Warrants
 MEXX - Direxion Daily MSCI Mexico Bull 3X ETF
 MF - MindForge Inc. - Class A Ordinary Shares
 MFA - MFA Financial, Inc.
@@ -7750,6 +7749,7 @@ NEXA - Nexa Resources S.A. Common Shares
 NEXM - NexMetals Mining Corp. - Common Stock
 NEXN - Nexxen International Ltd. - Ordinary Shares
 NEXR - Nexera Technologies Ltd - Ordinary Shares
+NEXRW - Nexera Technologies Ltd - Warrant
 NEXT - NextDecade Corporation - Common Stock
 NFE - New Fortress Energy Inc. - Class A Common Stock
 NFEB - Innovator Growth-100 Power Buffer ETF - February
@@ -8704,7 +8704,7 @@ PHIO - Phio Pharmaceuticals Corp. - Common Stock
 PHK - Pimco High Income Fund
 PHM - PulteGroup, Inc. Common Stock
 PHO - Invesco Water Resources ETF
-PHOE - Phoenix Asia Holdings Limited - Ordinary Shares
+PHOE - Phoenix Asia Holdings Limited - Class A Ordinary Shares
 PHOS - First Phosphate Corp. - American Depositary Shares
 PHOX - Aura AI Photonics ETF
 PHR - Phreesia, Inc. Common Stock
@@ -8865,6 +8865,7 @@ POLA - Polar Power, Inc. - Common Stock
 POLE - Andretti Acquisition Corp. II - Class A Ordinary Shares
 POLEU - Andretti Acquisition Corp. II - Unit
 POLEW - Andretti Acquisition Corp. II - Warrant
+POLS - Quantify Quiver Political Capital ETF
 POM - POMDOCTOR LIMITED - Class A Ordinary Shares
 POMG - PRIMECAP Odyssey Discovery ETF
 PONO - Pono Capital Four, Inc. - Class A Ordinary Shares
@@ -9968,6 +9969,7 @@ SCZ - iShares MSCI EAFE Small-Cap ETF
 SCZM - Santacruz Silver Mining Ltd. - Common Shares
 SD - SandRidge Energy, Inc. Common Stock
 SDA - SunCar Technology Group Inc. - Ordinary Shares
+SDAWW - SunCar Technology Group Inc. - Warrant
 SDC - KICK Space Data Center & Infrastructure Index ETF
 SDCI - USCF SummerHaven Dynamic Commodity Strategy No K-1 Fund
 SDCP - Virtus Newfleet Short Duration Core Plus Bond ETF
@@ -10154,7 +10156,7 @@ SIJ - ProShares UltraShort Industrials
 SIL - Global X Silver Miners ETF
 SILC - Silicom Ltd - Ordinary Shares
 SILJ - Amplify Junior Silver Miners ETF
-SILO - Silo Pharma, Inc. - Common Stock
+SILO - Silo Innovations, Inc. - Common Stock
 SIM - Grupo Simec, S.A.B. de C.V. American Depositary Shares
 SIMA - SIM Acquisition Corp. I - Class A Ordinary Shares
 SIMAU - SIM Acquisition Corp. I - Unit
@@ -10547,6 +10549,7 @@ SPXV - ProShares S&P 500 Ex-Health Care ETF
 SPXX - Nuveen S&P 500 Dynamic Overwrite Fund
 SPY - State Street SPDR S&P 500 ETF Trust
 SPYA - Twin Oak Endure ETF
+SPYB - State Street S&P 500 Laddered 10% Buffer ETF
 SPYC - Simplify US Equity PLUS Convexity ETF
 SPYD - State Street SPDR Portfolio S&P 500 High Dividend ETF
 SPYG - State Street SPDR Portfolio S&P 500 Growth ETF
@@ -10751,7 +10754,6 @@ SVM - Silvercorp Metals Inc. Common Shares
 SVOL - Simplify Volatility Premium ETF
 SVRA - Savara, Inc. - Common Stock
 SVRE - SaverOne 2014 Ltd. - American Depositary Shares
-SVREW - SaverOne 2014 Ltd. - Warrant
 SVRN - SVRN, Inc. - Common Stock
 SVTN - Corgi FTSE 7-10 Year U.S. Treasury Bond ETF
 SVV - Savers Value Village, Inc. Common Stock
@@ -10776,7 +10778,6 @@ SXQG - ETC 6 Meridian Quality Growth ETF
 SXT - Sensient Technologies Corporation Common Stock
 SXTC - China SXT Pharmaceuticals, Inc. - Class A Ordinary Shares
 SXTP - 60 Degrees Pharmaceuticals, Inc. - Common Stock
-SXTPW - 60 Degrees Pharmaceuticals, Inc. - Warrant
 SY - So-Young International Inc. - American Depository Shares
 SYBT - Stock Yards Bancorp, Inc. - Common Stock
 SYF - Synchrony Financial Common Stock
@@ -11135,11 +11136,13 @@ TMO - Thermo Fisher Scientific Inc Common Stock
 TMP - Tompkins Financial Corporation Common Stock
 TMQ - Trilogy Metals Inc. Common Stock
 TMS - Teamshares Inc. - Common Stock
+TMSD - Thornburg Short Municipal Income ETF
 TMSF - T. Rowe Price Multi-Sector Income ETF
 TMSL - T. Rowe Price Small-Mid Cap ETF
 TMTS - Spartacus Acquisition Corp. II - Class A Ordinary Shares
 TMTSU - Spartacus Acquisition Corp. II - Unit
 TMTSW - Spartacus Acquisition Corp. II - Warrants
+TMUN - Thornburg Municipal Income ETF
 TMUS - T-Mobile US, Inc. - Common Stock
 TMUSI - T-Mobile US, Inc. - 5.500% Senior Notes due June 2070
 TMUSL - T-Mobile US, Inc. - 6.250% Senior Notes due 2069
@@ -12669,7 +12672,6 @@ ZECP - Zacks Earnings Consistent Portfolio ETF
 ZECX - 2x ZCSH ETF
 ZENA - ZenaTech, Inc. - Common Stock
 ZEO - Zeo Energy Corporation - Class A Common Stock
-ZEOWW - Zeo Energy Corporation - Warrants
 ZEPP - Zepp Health Corporation American depositary shares, each representing sixteen Class A ordinary shares
 ZETA - Zeta Global Holdings Corp. Class A Common Stock
 ZFEB - Innovator Equity Defined Protection ETF - 1 Yr February
